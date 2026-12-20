@@ -1,66 +1,64 @@
+<div align="center">
+
 # Flutter Student Registration
 
-A simple student registration application developed with Flutter as part of my studies in mobile development.
+**A registration form with field validation, a live preview and a summary screen.**
 
-The project demonstrates the fundamentals of building forms, validating user input, managing state, creating responsive layouts, and navigating between screens with Flutter.
+<img src="https://img.shields.io/badge/Flutter-011356?style=flat-square&logo=flutter&logoColor=16E6FF" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-011356?style=flat-square&logo=dart&logoColor=16E6FF" alt="Dart">
+<img src="https://img.shields.io/badge/Material_Design-011356?style=flat-square&logo=materialdesign&logoColor=16E6FF" alt="Material Design">
+
+</div>
+
+## About
+
+I built this app in the mobile development classes of my Systems Analysis and Development degree at USCS, to practice forms and navigation between screens.
 
 ## Features
 
-- Student registration form
-- Name validation
-- Email validation
-- Age validation
-- Course selection using a dropdown
-- Option to receive email updates
-- Real-time registration preview
-- Form reset
-- Registration summary screen
-- Navigation between screens
+- Form with name, email, age, course and a newsletter option.
+- Validation on every required field before saving.
+- Preview that updates as you type.
+- Summary screen with the submitted data.
+- Button to clear the form.
 
-## Technologies
+### Validation rules
 
-- Flutter
-- Dart
-- Material Design
+| Field | Rule |
+| --- | --- |
+| Name | Required, at least 3 characters |
+| Email | Required, in a valid format |
+| Age | Required, whole number from 0 to 120 |
+| Course | Required, chosen from a list |
 
-## Concepts Practiced
-
-This project explores several Flutter concepts, including:
-
-- `StatelessWidget`
-- `StatefulWidget`
-- `setState`
-- `TextEditingController`
-- `Form`
-- `GlobalKey<FormState>`
-- `TextFormField`
-- Form validation
-- `DropdownButtonFormField`
-- `SwitchListTile`
-- `Row`
-- `Column`
-- `Expanded`
-- `Container`
-- `Card`
-- `SingleChildScrollView`
-- `Navigator`
-- `MaterialPageRoute`
-
-## Project Structure
+## Project structure
 
 ```text
 lib/
-├── model/
-│   └── Aluno.dart
-└── main.dart
+├── main.dart           Form, preview and summary screen
+└── model/
+    └── Aluno.dart      Student data model
+```
+
+The form creates an `Aluno` object and passes it to the summary screen with `Navigator.push`. Nothing is stored after the app closes.
 
 ## Getting started
 
-Install Flutter and start an emulator or connect a device. From the project root, run the following commands.
+You need [Flutter](https://docs.flutter.dev/get-started/install) installed. Run `flutter doctor` to check your setup.
 
-```sh
+```bash
+git clone https://github.com/mateusprogrid/flutter-student-registration.git
+cd flutter-student-registration
 flutter pub get
 flutter run
 ```
 
-Try submitting an empty form to check validation. Then complete the required fields with sample data and review the registration summary.
+The interface is in Portuguese.
+
+---
+
+<div align="center">
+
+Built by **Mateus Melo** · [Portfolio](https://hub.mateusmelo.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/mateus-melo-746818364/) · [GitHub](https://github.com/mateusprogrid)
+
+</div>
