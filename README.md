@@ -53,3 +53,14 @@ lib/
 ├── model/
 │   └── Aluno.dart
 └── main.dart
+
+## Getting started
+
+Install Flutter and start an emulator or connect a device. From the project root, run the following commands.
+
+```sh
+flutter pub get
+flutter run
+```
+
+Try submitting an empty form to check validation. Then complete the required fields with sample data and review the registration summary.
